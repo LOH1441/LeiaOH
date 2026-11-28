@@ -1,8 +1,14 @@
 body {
-background: #0af3ff;
-background: radial-gradient(circle, rgba(10, 243, 255, 1) 0%, rgba(9, 9, 121, 1) 55%, rgba(2, 3, 18, 1) 100%);
-
+/* background: #0af3ff;
+background: radial-gradient(circle, rgba(10, 243, 255, 1) 0%, rgba(9, 9, 121, 1) 55%, rgba(2, 3, 18, 1) 100%); */
+background-image: url("c:\\Users\\pinea\\Pictures\\windowsbackground.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
 }
+
 
 section.box {
 	border: 2px dotted #1184ab;

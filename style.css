@@ -13,3 +13,12 @@ section.box {
     width: 70%;
     position: center;
 }
+section.box2 {
+	border: 2px dotted #1184ab;
+    background-color: #74d4fa;
+	padding: 5pt;
+	margin-bottom: 30pt;
+    border-radius: 10px;
+    width: 90%;
+    position: center;
+}

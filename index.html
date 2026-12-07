@@ -3,14 +3,28 @@
 
     <script>
     
+    
      function changeColor(colour1 , colour2) 
      {
             /*document.body.style.backgroundColor = "#b76666";*/
-        document.body.style.backgroundColor = colour1;
-
+        // document.body.style.backgroundColor = colour1;
+    
         /*document.body.style.color = "#7d1e1e";*/
         document.body.style.color = colour2;
 
+
+
+        if (colour1 === '#c8984f') {
+            document.getElementById("box").classList.add("is-orange");
+            document.getElementById("box").classList.remove("is-green");
+            document.getElementById("box2").classList.add("is-orange");
+            document.getElementById("box2").classList.remove("is-green");
+        } else if (colour1 === '#4aa769') {
+            document.getElementById("box").classList.add("is-green");
+            document.getElementById("box").classList.remove("is-orange");
+            document.getElementById("box2").classList.add("is-green");
+            document.getElementById("box2").classList.remove("is-orange");
+        }
      }
 
     </script>
@@ -41,7 +55,8 @@
          <p> this is</p>
         <img src="images/leiaohdigitalHeader.png" alt="title" width="400" height="200">
 
-
+            <div id="box" class="box"></div>
+         <  div id="box2" class="box2"></div>
 
     </section>
          <p>
@@ -65,8 +80,8 @@
         
          <!-- <p> i dont knwow what im doing, this is my first time ever uaing html and its pretty easy ngl</p>
           <p> Github leaves alot to be desired however</p> -->
-<p> I am Leia or Banksy or Pinchy or whatever at this point i guess
-     i am 21 and do stupid antisocial activities such as art and coding instead of getting a life </p>
+<p> I am Leia or Banksy or Pinchy or whatever at this point i guess </p>
+   <p> i am 21 and do stupid antisocial activities such as art and coding instead of getting a life </p>
 
        
 
@@ -82,8 +97,8 @@
          <button onclick="window.location.href='games.html';" style="background-color: #e5e86d; color: #645b17;">Heres snake that i made and totally didnt just copy and paste the code from the internet</button>
         
          <p>Are you a Bastard or a Bitch</p>
-         <button onclick="changeColor('#b76666', '#7d1e1e')" style="background-color: #b76666; color: #7d1e1e;"> Bastard </button>
-            <button onclick="changeColor('#934fc8', '#491a66')" style="background-color: #934fc8; color: #491a66;">Bitch</button>
+         <button onclick="document.getElementById('box').style.backgroundColor = '#4aa769'; document.getElementById('box').style.color = '#085c29';" style="background-color: #4aa769; color: #085c29;"> Bastard </button>
+            <button onclick="changeColor('#c8984f', '#753e08')" style="background-color: #c8984f; color: #753e08;">Bitch</button>
  
 
 

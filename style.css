@@ -12,7 +12,7 @@ background-image: url("images/windows.png");
 
 section.box {
 	border: 2px dotted #1184ab;
-	backdrop-filter: blur(100px);
+	/*backdrop-filter: blur(100px);
     background-color: #74d4fa4D;
     background-transparency: 
 	padding: 5pt;
@@ -21,7 +21,7 @@ section.box {
     width: 70%;
     position: center;
 	/* From https://css.glass */
-background: rgba(255, 255, 255, 0.26);
+/*background: rgba(255, 255, 255, 0.26);
 border-radius: 40px;
   box-shadow: 
     0 8px 32px rgba(0, 0, 0, 0.1),
@@ -31,7 +31,7 @@ border-radius: 40px;
   position: relative;
 backdrop-filter: blur(7.7px);
 -webkit-backdrop-filter: blur(7.7px);
-border: 1px solid rgba(255, 255, 255, 1);
+border: 1px solid rgba(255, 255, 255, 1); */
 	
 }
 .box.box2

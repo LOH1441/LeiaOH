@@ -29,12 +29,9 @@ backdrop-filter: blur(7.7px);
 border: 1px solid rgba(255, 255, 255, 1);
 	
 }
-section.box2 {
-	border: 2px dotted #1184ab;
-    background-color: #74d4fa;
-	padding: 5pt;
-	margin-bottom: 30pt;
-    border-radius: 40px;
+section.box,
+#box2 
+{
     width: 90%;
     position: center;
 }

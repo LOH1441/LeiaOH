@@ -12,6 +12,7 @@ background-image: url("images/windows.png");
 
 section.box {
 	border: 2px dotted #1184ab;
+	backdrop-filter: blur(15px);
     background-color: #74d4fa;
 	padding: 5pt;
 	margin-bottom: 30pt;

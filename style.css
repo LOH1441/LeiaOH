@@ -160,3 +160,9 @@ div.scroll-container img {
 }
 
 
+p {
+display: block;
+margin-block-start: 1em;
+margin-inline-start: 0px;
+}
+

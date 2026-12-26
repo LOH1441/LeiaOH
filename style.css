@@ -10,6 +10,12 @@ background-image: url("images/windows.png");
 }
 
 main {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
 }
 
@@ -41,7 +47,14 @@ border: 1px solid rgba(255, 255, 255, 1); */
 .box.box2
 {
     width: 90%;
-    position: center;
+    margin: 0 auto;
+}
+
+.box.box2 img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
 }
 
 .box.is-orange {
@@ -74,6 +87,12 @@ border: 1px solid rgba(255, 255, 255, 1); */
     width: 25%;
 }
 
+.left-content ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
 .content-layout section.box {
     width: 70%;
     margin: 0;
@@ -88,22 +107,6 @@ border: 1px solid rgba(255, 255, 255, 1); */
     .content-layout section.box {
         width: 100%;
     }
-
-
-	@keyframes myAnimation {
-  from {background-color: red;}
-  to {background-color: yellow;}
-}
-
-/* The element to apply the animation to */
-div {
-  width: 100px;
-  height: 100px;
-  background-color: red;
-  animation-name: myAnimation;
-  animation-duration: 4s;
-}
-
 }
 
 

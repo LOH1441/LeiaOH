@@ -2,10 +2,10 @@ body {
 /* background: #0af3ff;
 background: radial-gradient(circle, rgba(10, 243, 255, 1) 0%, rgba(9, 9, 121, 1) 55%, rgba(2, 3, 18, 1) 100%); */
 background-image: url("images/windows.png");
-    background-size: auto;
-    background-repeat: repeat;
+    background-size: stretch;
+    background-repeat: no-repeat;
     background-attachment: fixed;
-    
+
 
 
  cursor: url("mouseyippie.png"), auto;

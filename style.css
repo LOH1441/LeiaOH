@@ -166,3 +166,6 @@ margin-block-start: 1em;
 margin-inline-start: 0px;
 }
 
+audio {
+    background-color: #00000000;
+}

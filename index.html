@@ -1,39 +1,10 @@
 <!DOCTYPE html>
 <html>
 
-    <script>
-    
-    
-     function changeColor(colour1 , colour2) 
-     {
-            /*document.body.style.backgroundColor = "#b76666";*/
-        // document.body.style.backgroundColor = colour1;
-    
-        /*document.body.style.color = "#7d1e1e";*/
-        document.body.style.color = colour2;
-
-
-
-        if (colour1 === '#c8984f') {
-            document.getElementById("box").classList.add("is-orange");
-            document.getElementById("box").classList.remove("is-green");
-            document.getElementById("box2").classList.add("is-orange");
-            document.getElementById("box2").classList.remove("is-green");
-        } else if (colour1 === '#4aa769') {
-            document.getElementById("box").classList.add("is-green");
-            document.getElementById("box").classList.remove("is-orange");
-            document.getElementById("box2").classList.add("is-green");
-            document.getElementById("box2").classList.remove("is-orange");
-        }
-     }
-
-    </script>
-
-
     <head>
         <title>cool dudes only</title>
         <link rel="stylesheet" href="style.css">
-
+        <script src="script.js" defer></script>
     </head>
     
     <link rel="icon" href="https://images.icon-icons.com/61/PNG/96/website_web_12218.png">
@@ -42,6 +13,9 @@
 
 
     <body>
+
+        <canvas id="canvas" aria-hidden="true"></canvas>
+
         <audio autoplay>
   <source src="Y2Mate.is-hydrate_afrutigeraeroplaylist (1).mp3" type="audio/mpeg">
 Your browser does not support the audio element.

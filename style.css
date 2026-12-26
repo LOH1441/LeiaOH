@@ -99,8 +99,17 @@ div {
   animation-name: myAnimation;
   animation-duration: 4s;
 }
-	
+
 }
+
+
+     canvas {
+        display: block;
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 10;
+      }
 
 
 

@@ -21,7 +21,7 @@ main {
 
 
 section.box {
-	border: 2px dotted #1184ab;
+	 /* border: 2px dotted #1184ab; */
 	/*backdrop-filter: blur(100px);
     background-color: #74d4fa4D;
     background-transparency: 
@@ -169,3 +169,4 @@ margin-inline-start: 0px;
 audio {
     background-color: #00000000;
 }
+
